@@ -1,0 +1,11 @@
+name: OrebfuscatorAndBetterStructureSpawnFix
+description: $description
+prefix: OrebfuscatorAndBetterStructureSpawnFix
+version: '${version}'
+
+main: me.itstautvydas.oabssf.OABSSFPlugin
+api-version: '1.21'
+depend: [ Orebfuscator, BetterStructures ]
+
+authors: [ ItsTauTvyDas ]
+website: https://itstautvydas.me
